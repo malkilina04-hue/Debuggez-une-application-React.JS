@@ -8,5 +8,8 @@ describe("Date helper", () => {
         it("the function return juillet for 2022-07-08 as date", () => {
             expect(getMonth(new Date("2022-07-08"))).toBe("juillet");
         });
+                it("the function return décembre for 2022-12-15 as date", () => {
+            expect(getMonth(new Date("2022-12-15"))).toBe("décembre");
+        });
     });
 })
