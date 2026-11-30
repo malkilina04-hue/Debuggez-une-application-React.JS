@@ -32,11 +32,16 @@ describe("When a page is created", () => {
   it("a list of events is displayed", () => {
     // to implement
   })
-  it("a list a people is displayed", () => {
-    // to implement
+  it("a list a people is displayed", async () => {
+    render(<Home />);
+    await screen.findByText("Samira");
+    await screen.findByText("Jean-baptiste");
+    await screen.findByText("Alice");
   })
-  it("a footer is displayed", () => {
-    // to implement
+  it("a footer is displayed", async () => {
+    render(<Home />);
+    await screen.findByText("Contactez-nous");
+    await screen.findByText("contact@724events.com");
   })
   it("an event card, with the last event, is displayed", () => {
     // to implement
